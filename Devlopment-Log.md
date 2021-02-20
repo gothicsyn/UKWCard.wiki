@@ -1,7 +1,4 @@
-# Developer Diary
-
-## Devils Inc Studios
-## UKW Combat Card Game
+# UKW Combat Card Game
 
 ## Version 0.0.1
 Basic Setup of Unity 2018. 
