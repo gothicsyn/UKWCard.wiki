@@ -17,5 +17,15 @@ Basic Setup of Unity 2018.
 ## Changed
 * To use an Array instead of hard coding each card.
 
+## Version 0.1.0
+### Added
+* New card prefab design.
+* New front card style.
+* New back card style.
+## Fixed
+## Changed
+* To use an Array instead of hard coding each card.
+
+
 
 
