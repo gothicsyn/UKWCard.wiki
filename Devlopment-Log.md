@@ -25,7 +25,12 @@ Basic Setup of Unity 2018.
 * New Weapon Cards.
 * New Move Cards.
 * New Wrestler Cards.
+* Ability to Preview Cards.
+* Added Crowd Influence Visuals.
+* Burning ropes timer Visuals.
+
 ## Fixed
+* Leonie Image because it would not size correctly.
 ## Changed
 * To use an Array instead of hard coding each card.
 
