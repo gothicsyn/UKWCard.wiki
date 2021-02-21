@@ -29,10 +29,17 @@ Basic Setup of Unity 2018.
 * Added Crowd Influence Visuals.
 * Burning ropes timer Visuals.
 
-## Fixed
+### Fixed
 * Leonie Image because it would not size correctly.
-## Changed
+### Changed
 * To use an Array instead of hard coding each card.
+
+## Version 0.1.1
+### Added
+### Fixed
+* Issue with Finisher Button being off centre.
+### Changed
+
 
 
 
