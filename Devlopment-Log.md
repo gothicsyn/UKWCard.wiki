@@ -22,6 +22,9 @@ Basic Setup of Unity 2018.
 * New card prefab design.
 * New front card style.
 * New back card style.
+* New Weapon Cards.
+* New Move Cards.
+* New Wrestler Cards.
 ## Fixed
 ## Changed
 * To use an Array instead of hard coding each card.
