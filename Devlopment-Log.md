@@ -36,11 +36,10 @@ Basic Setup of Unity 2018.
 
 ## Version 0.1.1
 ### Added
+* New damage indication visuals
 ### Fixed
 * Issue with Finisher Button being off centre.
+* Timer Canvas being incorrectly displayed and shaped.
+* Issue where the camera wouldn’t render World Space objects correctly. 
 ### Changed
-
-
-
-
-
+* Added new fonts to make cards look more unique.
